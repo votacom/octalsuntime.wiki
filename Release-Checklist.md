@@ -7,4 +7,4 @@ Before creating a new (major/minor/patch) release, make sure that the latest mas
 
 Once these criteria are met, release by doing the following:
 * In github, create a release from the latest master branch and tag it with "v\<version name\>" (e.g. v1.0.4)
-* F-Droid's build mechanism should automatically detect the new version on github, build and sign the new release's APK, and publish it in the F-Droid public repository. Double-check that the automatic F-Droid build succeeds.
+* F-Droid's build mechanism should automatically detect the new version on github, build and sign the new release's APK, and publish it in the F-Droid public repository. Double-check that the automatic F-Droid build succeeds, e.g. on the [F-Droid Monitor](https://monitor.f-droid.org/builds), or by checking methods in the [FAQ](https://gitlab.com/fdroid/wiki/-/wikis/FAQ).
